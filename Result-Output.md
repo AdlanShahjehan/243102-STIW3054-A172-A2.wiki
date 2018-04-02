@@ -1,0 +1,1 @@
+![Result/Output](https://github.com/AdlanShahjehan/243102-STIW3054-A172-A2/blob/master/result.png)
