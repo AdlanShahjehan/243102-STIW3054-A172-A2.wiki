@@ -4,7 +4,7 @@
 
 ### `U5a (BSc IT)`
 
-# | Matric # | Name | Supervisor | 
+No | Matric | Name | Supervisor | 
 :--:|:--:|--|-- 
 1 | 218780 | SAFFREE MA | Dr Amran Ahmad | 
 2 | 223607 | WAN MEERA CHE AMRI | Ahmad Tajudin Baharin | 
