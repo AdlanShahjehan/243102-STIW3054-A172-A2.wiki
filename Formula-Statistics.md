@@ -5,4 +5,5 @@ while(in.hasNextLine())  {
 String line = in.nextLine();
 chars += line.length();
 words += new StringTokenizer(line, " ,").countTokens();
+}
 ```
